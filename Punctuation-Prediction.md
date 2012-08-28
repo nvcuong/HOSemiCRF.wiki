@@ -1,6 +1,6 @@
 ### DATA
-* Training data: run/punc/punc.tr
-* Testing data: run/punc/punc.ts
+* Training data: punc.tr
+* Testing data: punc.ts
 
 ### RUN THE PROGRAM
 
