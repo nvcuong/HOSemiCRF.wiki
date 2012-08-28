@@ -1,5 +1,6 @@
 ### RUN THE PROGRAM
-java Applications.PunctuationPredictor <all|train|test> <configuration file>
+
+    java Applications.PunctuationPredictor <all|train|test> <configuration file>
 
 ### CONFIGURATION FILE
 
