@@ -3,7 +3,9 @@ WARNING: HOSemiCRF may require a lot of memory usage. It is best to run the prog
 Compilation requirement: Apache Ant (http://ant.apache.org/)
 
 Steps for compilation:
+
 1. Download the HOSemiCRF repository as a zip file: nvcuong-HOSemiCRF-xxxxxxx.zip
+
 2. Unzip the file:
 
     unzip nvcuong-HOSemiCRF-xxxxxxx.zip
