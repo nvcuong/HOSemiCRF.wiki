@@ -1,8 +1,8 @@
 WARNING: HOSemiCRF may require a lot of memory usage. It is best to run the program in parallel on a computing cluster with lots of memory.
 
-Compilation requirement: Apache Ant (http://ant.apache.org/)
+COMPILATION REQUIREMENT: Apache Ant (http://ant.apache.org/)
 
-Steps for compilation:
+STEPS FOR COMPILATION:
 
 1. Download the HOSemiCRF repository as a zip file: nvcuong-HOSemiCRF-xxxxxxx.zip
 
