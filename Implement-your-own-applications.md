@@ -9,7 +9,7 @@
 8. Call the train(...) method of the high-order semi-CRF model.
 
 ### Steps for testing
-1. Read the label map, feature generator, and the high-order semi-CRF model from file.
+1. Read the label map, feature generator, and the high-order semi-CRF model from files.
 2. Create a dataset object from your testing data.
 3. Call the runViterbi(...) method of the high-order semi-CRF model.
 4. Score the results by using the Scorer class.
