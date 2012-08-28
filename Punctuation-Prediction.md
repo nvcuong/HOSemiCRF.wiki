@@ -7,4 +7,4 @@
 See [Configuration](https://github.com/nvcuong/HOSemiCRF/wiki/Configuration)
 
 ### CHANGING FEATURES
-Change method createFeatureGenerator() in Applications/PunctuationPredictor.java
+Change method **createFeatureGenerator()** in **Applications/PunctuationPredictor.java**
