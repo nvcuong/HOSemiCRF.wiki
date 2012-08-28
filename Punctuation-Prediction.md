@@ -1,7 +1,7 @@
 ### DATA
+* Data gathered from transcripts of TV series.
 * Training data: punc.tr
 * Testing data: punc.ts
-* Data gathered from transcripts of TV series.
 
 ### RUN THE PROGRAM
 
