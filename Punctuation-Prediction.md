@@ -1,3 +1,7 @@
+### DATA
+* Training data: run/punc/punc.tr
+* Testing data: run/punc/punc.ts
+
 ### RUN THE PROGRAM
 
     java Applications.PunctuationPredictor <all|train|test> <configuration file>
