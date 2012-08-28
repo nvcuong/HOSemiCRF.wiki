@@ -5,6 +5,7 @@ This is the implementation for High-order semi-Markov Conditional Random Fields.
 * [Compilation](https://github.com/nvcuong/HOSemiCRF/wiki/Compilation)
 * Application 1: Punctuation Prediction
 * Application 2: Reference Prediction
+* [Configuration File](https://github.com/nvcuong/HOSemiCRF/wiki/Configuration)
 * Implement your own application
 
 # Papers
