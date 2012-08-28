@@ -7,4 +7,4 @@
 See [Configuration](https://github.com/nvcuong/HOSemiCRF/wiki/Configuration)
 
 ### CHANGING FEATURES
-Change method createFeatureGenerator() in Applications/ReferenceTagger.java
+Change method _createFeatureGenerator()_ in _Applications/ReferenceTagger.java_
