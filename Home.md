@@ -1,6 +1,12 @@
 # Introduction
 This is the implementation for High-order semi-Markov Conditional Random Fields.
 
+# Information
+* Compilation
+* Run application 1: Punctuation Prediction
+* Run application 2: Reference Prediction
+* Implement your own application
+
 # Papers
 1. Nan Ye, Wee Sun Lee, Hai Leong Chieu, Dan Wu. **Conditional Random Fields with High-Order Features for Sequence Labeling**. NIPS 2009.
 2. Viet Cuong Nguyen, Nan Ye, Wee Sun Lee, Hai Leong Chieu. **Semi-Markov Conditional Random Field with High-Order Features**. ICML Workshop on Structured Sparsity: Learning and Inference, 2011.
@@ -11,6 +17,3 @@ This is the implementation for High-order semi-Markov Conditional Random Fields.
 * [Nguyen Viet Cuong](https://www.comp.nus.edu.sg/~nvcuong/)
 * Sumit Bhagwani
 * [Ye Nan](http://www.comp.nus.edu.sg/~yenan/)
-
-# Information
-Compilation
