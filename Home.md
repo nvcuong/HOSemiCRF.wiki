@@ -2,7 +2,7 @@
 This is the implementation for High-order semi-Markov Conditional Random Fields.
 
 # Information
-* Compilation
+* [Compilation](https://github.com/nvcuong/HOSemiCRF/wiki/Compilation-Steps)
 * Run application 1: Punctuation Prediction
 * Run application 2: Reference Prediction
 * Implement your own application
