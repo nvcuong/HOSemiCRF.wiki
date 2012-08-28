@@ -12,5 +12,5 @@
 5. **maxSegment**: Maximum length of a segment (value = 1 or -1). If maxSegment = 1, the trained model is linear-CRF. If maxSegment = -1, the trained model is semi-CRF. The maximum length of the semi-CRF segments will be determined automatically (default = -1).
 
 ### Examples
-* [run/punc/punc.conf](https://github.com/nvcuong/HOSemiCRF/blob/master/run/punc/punc.conf)
-* [run/ref/ref.conf](https://github.com/nvcuong/HOSemiCRF/blob/master/run/ref/ref.conf)
+* [punc.conf](https://github.com/nvcuong/HOSemiCRF/blob/master/run/punc/punc.conf)
+* [ref.conf](https://github.com/nvcuong/HOSemiCRF/blob/master/run/ref/ref.conf)
