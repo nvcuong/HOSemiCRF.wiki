@@ -16,5 +16,5 @@ This is the implementation for High-order semi-Markov Conditional Random Fields.
 * [Chieu Hai Leong](http://www.comp.nus.edu.sg/~g0404406/)
 * [Lee Wee Sun](https://www.comp.nus.edu.sg/~leews/)
 * [Nguyen Viet Cuong](https://www.comp.nus.edu.sg/~nvcuong/)
-* Sumit Bhagwani
+* [Sumit Bhagwani](http://www.cse.iitk.ac.in/users/sumitb/)
 * [Ye Nan](http://www.comp.nus.edu.sg/~yenan/)
