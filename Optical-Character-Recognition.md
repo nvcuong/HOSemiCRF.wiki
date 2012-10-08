@@ -9,7 +9,7 @@
 
 See [Configuration](https://github.com/nvcuong/HOSemiCRF/wiki/Configuration)
 
-Note: There is no need to specify the _maxSegment_ parameter in the configuration file.
+Note: There is no need to specify the **maxSegment** parameter in the configuration file.
 
 ### CHANGING FEATURES
 Change method **createFeatureGenerator()** in **OCR/OCR.java**
