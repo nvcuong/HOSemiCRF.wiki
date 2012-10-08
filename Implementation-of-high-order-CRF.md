@@ -1,1 +1,4 @@
-If you only need to use high-order CRF,
+We provide the HOCRF package in case you only need to use high-order CRF. The implementation of high-order CRF in the HOCRF package is faster than the implementation in HOSemiCRF package.
+
+Application that uses the HOCRF package:
+* [Optical Character Recognition] (#)
