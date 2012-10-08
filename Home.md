@@ -8,6 +8,7 @@ This is the implementation for High-order semi-Markov Conditional Random Fields.
 * [Configuration File](https://github.com/nvcuong/HOSemiCRF/wiki/Configuration)
 * [Implement your own applications](https://github.com/nvcuong/HOSemiCRF/wiki/Implement-your-own-applications)
 * [The HOCRF package] (https://github.com/nvcuong/HOSemiCRF/wiki/The-HOCRF-package)
+* [Application for HOCRF: Optical Character Recognition] (https://github.com/nvcuong/HOSemiCRF/wiki/Optical-Character-Recognition)
 
 # Papers
 1. Nan Ye, Wee Sun Lee, Hai Leong Chieu, Dan Wu. **Conditional Random Fields with High-Order Features for Sequence Labeling**. NIPS 2009.
