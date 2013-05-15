@@ -6,13 +6,13 @@ HOSemiCRF may require a lot of memory usage. It is best to run the program in pa
 
 ### STEPS FOR COMPILATION
 
-1. Download the HOSemiCRF repository as a zip file: nvcuong-HOSemiCRF-xxxxxxx.zip
+1. Download the HOSemiCRF repository as a zip file: HOSemiCRF-master.zip
 2. Unzip the file:
 
-    unzip nvcuong-HOSemiCRF-xxxxxxx.zip
+    unzip HOSemiCRF-master.zip
 3. Compile the program:
 
-    cd nvcuong-HOSemiCRF-xxxxxxx
+    cd HOSemiCRF-master
 
     ant
 
