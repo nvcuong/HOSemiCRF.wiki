@@ -13,7 +13,7 @@ This is the implementation for High-order semi-Markov Conditional Random Fields.
 # Papers
 1. Nan Ye, Wee Sun Lee, Hai Leong Chieu, Dan Wu. **Conditional Random Fields with High-Order Features for Sequence Labeling**. NIPS 2009.
 2. Viet Cuong Nguyen, Nan Ye, Wee Sun Lee, Hai Leong Chieu. **Semi-Markov Conditional Random Field with High-Order Features**. ICML Workshop on Structured Sparsity: Learning and Inference, 2011.
-3. Nguyen Viet Cuong, Nan Ye, Wee Sun Lee, Hai Leong Chieu. **Conditional Random Field with High-order Dependencies for Sequence Labeling and Segmentation**. Journal of Machine Learning Research (JMLR 2014).
+3. Nguyen Viet Cuong, Nan Ye, Wee Sun Lee, Hai Leong Chieu. **Conditional Random Field with High-order Dependencies for Sequence Labeling and Segmentation**. Journal of Machine Learning Research, 2014.
 
 # People
 * [Chieu Hai Leong](http://www.comp.nus.edu.sg/~g0404406/)
